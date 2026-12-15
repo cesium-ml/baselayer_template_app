@@ -23,7 +23,7 @@
     "@types/react": "19.3.0",
     "@types/react-dom": "19.3.0",
     "oxlint": "1.90.0",
-    "oxlint-tsgolint": "7.0.2005",
+    "oxlint-tsgolint": "7.0.2009",
     "typescript": "7.0.2"
   },
   "repository": {
